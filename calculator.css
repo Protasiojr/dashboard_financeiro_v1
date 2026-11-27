@@ -1,0 +1,45 @@
+.calculator-section .section-heading { margin-bottom: 9px; }
+.calculator-panel {
+  display: grid;
+  grid-template-columns: minmax(170px, .85fr) minmax(250px, 1.45fr) minmax(320px, 1.7fr);
+  align-items: end;
+  gap: 14px;
+  padding: 13px 15px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: linear-gradient(145deg, #141c31, #11182a);
+}
+.calc-field { display: flex; flex-direction: column; gap: 6px; color: #8792a8; font-size: 9px; }
+.amount-input-wrap, #calc-selection {
+  min-height: 37px;
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 7px;
+  background: #0d1426;
+  color: #e7eaf3;
+}
+.amount-input-wrap { display: flex; align-items: center; gap: 8px; padding: 0 10px; }
+.amount-input-wrap > span { color: #8995ad; font-size: 11px; }
+#calc-amount { width: 100%; border: 0; outline: 0; background: transparent; color: #f0f2f8; font: 600 13px 'DM Sans',sans-serif; }
+#calc-selection { width: 100%; padding: 0 10px; font: 500 11px 'DM Sans',sans-serif; }
+#calc-selection optgroup, #calc-selection option { background: #11182a; color: #e7eaf3; }
+.calc-result { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.calc-result-label { color: #a0abc0; font-size: 9px; }
+.calc-result-value { font: 700 21px Manrope,sans-serif; letter-spacing: -.5px; line-height: 1.1; }
+.calc-result-value.positive { color: var(--green); }
+.calc-result-value.negative { color: var(--red); }
+.calc-result-value.neutral { color: #dce1ee; }
+.calc-result-detail { color: #758199; font-size: 8px; line-height: 1.4; }
+.calculator-note { margin: 6px 2px 0; color: #657087; font-size: 8px; }
+@media (min-width: 1100px) and (min-height: 650px) {
+  .calculator-section { margin-bottom: 10px; }
+  .calculator-section .section-heading { margin-bottom: 6px; }
+  .calculator-panel { gap: 10px; padding: 8px 12px; }
+  .amount-input-wrap, #calc-selection { min-height: 32px; }
+  .calculator-note { margin-top: 4px; }
+  .market-card { min-height: 94px; padding-top: 8px; padding-bottom: 7px; }
+  .section-block { margin-bottom: 13px; }
+}
+@media (max-width: 760px) {
+  .calculator-panel { grid-template-columns: 1fr; gap: 11px; }
+  .calc-result { padding-top: 4px; }
+}

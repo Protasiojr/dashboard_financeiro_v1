@@ -1,0 +1,26 @@
+/* Compact desktop layout keeps all market and indicator cards in view on common laptop screens. */
+@media (min-width: 1100px) and (min-height: 650px) {
+  .main-content { padding: 0 24px 12px; }
+  .topbar { height: 48px; }
+  .intro { padding: 17px 0 13px; }
+  h1 { font-size: 24px; margin: 7px 0 4px; }
+  .intro p { font-size: 11px; }
+  .section-block { margin-bottom: 17px; }
+  .section-heading { margin-bottom: 9px; }
+  .section-heading h2 { font-size: 16px; margin-top: 3px; }
+  .market-grid, .indicators-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+  .market-card { min-height: 101px; padding: 10px 11px 9px; }
+  .asset-icon { width: 25px; height: 25px; }
+  .asset-name { margin-top: 5px; font-size: 9px; }
+  .asset-value { margin-top: 3px; font-size: 15px; }
+  .asset-value.small { font-size: 13px; }
+  .asset-change { margin-top: 4px; font-size: 8px; }
+  .indicator-card { min-height: 63px; padding: 9px 11px; }
+  .indicator-title { font-size: 9px; }
+  .indicator-sub { font-size: 7px; line-height: 1.35; }
+  .indicator-icon { width: 22px; height: 22px; margin-bottom: 5px; font-size: 11px; }
+  .indicator-value { font-size: 15px; }
+  .page-footer { padding-top: 9px; font-size: 8px; }
+}
+.update-values { display: flex; align-items: center; gap: 7px; }
+#market-date { color: #8c95aa; font-size: 9px; letter-spacing: 0; white-space: nowrap; }
