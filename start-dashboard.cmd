@@ -6,9 +6,9 @@ if not exist "%NODE18%" (
   pause
   exit /b 1
 )
-for /f %%R in ('powershell -NoProfile -Command "if (Test-NetConnection -ComputerName 127.0.0.1 -Port 3000 -InformationLevel Quiet) { 'BUSY' }"') do set "PORT_STATUS=%%R"
+for /f %%R in ('powershell -NoProfile -Command "if (Test-NetConnection -ComputerName 127.0.0.1 -Port 7722 -InformationLevel Quiet) { 'BUSY' }"') do set "PORT_STATUS=%%R"
 if "%PORT_STATUS%"=="BUSY" (
-  echo O servidor ja esta ativo na porta 3000. Abra http://localhost:3000 no navegador.
+  echo O servidor ja esta ativo na porta 7722. Abra http://localhost:7722 no navegador.
   pause
   exit /b 0
 )

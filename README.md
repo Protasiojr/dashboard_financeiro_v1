@@ -21,7 +21,7 @@ Requer Node.js 18 ou superior. Para usar a instalação local do Node 18 no Wind
 node server.js
 ```
 
-Abra `http://localhost:3000`. O dashboard atualiza os dados a cada minuto e permite atualização manual pelo botão no cabeçalho.
+Abra `http://localhost:7722`. O dashboard atualiza os dados a cada minuto e permite atualização manual pelo botão no cabeçalho.
 
 ## Fontes de dados
 
