@@ -1,6 +1,17 @@
-# Mercado Agora
+﻿# Mercado Agora
 
 Dashboard de cotações e indicadores financeiros em português, feito com HTML, CSS, JavaScript e Bootstrap via CDN.
+
+## Estrutura
+
+```text
+assets/
+  css/       Estilos da aplicação
+  js/        JavaScript da aplicação
+index.html   Página principal
+server.js    Servidor local e API de dados
+start-dashboard.cmd  Inicializador para Windows
+```
 
 ## Executar
 
